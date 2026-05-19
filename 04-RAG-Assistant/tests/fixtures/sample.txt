@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation (RAG) is a technique in natural language processing. It combines retrieval with text generation.
+
+RAG systems work by fetching relevant documents first. Then the LLM generates answers based on retrieved context. This approach improves accuracy.
+
+The key benefit is grounding answers in actual documents. It reduces hallucinations in language models. RAG enables fact-based question answering.
+
+Common RAG architectures include dense passage retrieval. They use embeddings to find relevant chunks. Then prompts are constructed with top-k results.
+
+Vector similarity search is crucial for RAG. Cosine similarity measures document relevance. It compares query vectors with stored chunk vectors.
+
+Chunking strategies matter in RAG systems. Fixed-size chunks with overlap work well. Semantic chunking is also effective for code.
+
+The LLM component interprets retrieved context. It generates natural language responses. The context window limits how much text can be provided.
